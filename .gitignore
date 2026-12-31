@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.aak-worktree/
+*.log
+.DS_Store

@@ -1,0 +1,22 @@
+[[gate]]
+name = "lint"
+cmd = "npm run lint"
+canary_path = "src/_canary_lint.ts"
+canary_text = """export const unused = 42;
+export function bad(x: any): any {
+    return x;
+}
+"""
+
+[[gate]]
+name = "test"
+cmd = "npm test"
+canary_path = "tests/_canary_test.test.ts"
+canary_text = """import { describe, it, expect } from 'vitest';
+
+describe('canary', () => {
+    it('must fail', () => {
+        expect(1).toBe(2);
+    });
+});
+"""

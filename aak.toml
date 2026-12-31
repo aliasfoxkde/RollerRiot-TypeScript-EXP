@@ -1,0 +1,25 @@
+attempts = 4
+review_rounds = 2
+audit_rounds = 2
+allow_unreviewed = false
+
+[agent]
+cmd = ["opencode", "run", "--auto", "-m", "fedora-direct/Turbo", "{prompt}"]
+interactive_cmd = ["opencode", "run", "--auto", "-m", "fedora-direct/Turbo", "{prompt}"]
+timeout_seconds = 3600
+
+[worktree]
+enabled = true
+dir = ".aak-worktree"
+branch = "aak/work"
+
+[planning]
+escalate = true
+
+[enforcement]
+think = true
+atomicity = true
+aegis = true
+opencodifier = true
+amortyx = true
+blocker_retries = 1
